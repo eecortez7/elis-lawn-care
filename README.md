@@ -1,4 +1,4 @@
-# elis-lawn-care
+# Eli's-Lawn-Care
 
 Cheat sheet, from eli to the hacker hahah --stupid coder joke
 
